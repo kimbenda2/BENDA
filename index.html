@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        button {
+            background-color: blue;
+            width: 80px;
+            height: 20px;
+        }
+    </style>
+    <title>MODERN WEB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="circle">
+            <a href="index.html">
+                <img src="C:\Users\HP\Desktop\WEB PRJ\Annotation 2026-02-24 165432.png" alt="LOGO SITE">
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>Welcome to My Website</h1>
+        <p>We build modern, responsive and creative websites.</p>
+        <a href="about.html" class="btn">Learn More</a>
+    </section>
+
+    <div class="container">
+        <h2>Our Services</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Beautiful and user-friendly website designs.</p>
+            </div>
+            <div class="card">
+                <h3>Development</h3>
+                <p>Fast and secure website development services.</p>
+            </div>
+            <div class="card">
+                <h3>SEO Optimization</h3>
+                <p>Improve your ranking and grow your business.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lower Section Button -->
+    <div class="lower-button-section">
+        <button id="colorButton" onclick="changeColor()" style="color:royalblue" aria-busy="true"
+            aria-selected="true">COLOURS</button>
+    </div>
+
+    <footer>
+        <p>© 2026 My Website | All Rights Reserved</p>
+    </footer>
+
+    <!-- JS -->
+    <script>
+        let isCyan = false;
+
+        function changeColor() {
+            if (isCyan) {
+                document.body.style.backgroundColor = "lightblue";
+            } else {
+                document.body.style.backgroundColor = "cyan";
+            }
+            isCyan = !isCyan;
+        }
+    </script>
+
+</body>
+
+</html>

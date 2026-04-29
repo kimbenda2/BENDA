@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Car Game</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background: #333;
+        }
+
+        #game {
+            position: relative;
+            width: 400px;
+            height: 600px;
+            margin: 50px auto;
+            background: #555;
+        }
+
+        .car {
+            width: 50px;
+            height: 100px;
+            position: absolute;
+            bottom: 10px;
+            left: 175px;
+            background: red;
+        }
+
+        .car {
+            width: 50px;
+            height: 100px;
+            position: absolute;
+            bottom: 10px;
+            left: 175px;
+            background: red;
+        }
+
+        .obstacle {
+            width: 50px;
+            height: 100px;
+            position: absolute;
+            top: -100px;
+            background: green;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="game">
+        <div class="car" id="player"></div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
